@@ -1,0 +1,11 @@
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\bin\Debug\Lector de notas.exe.config
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\bin\Debug\Lector de notas.exe
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\bin\Debug\Lector de notas.pdb
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector de notas.csproj.AssemblyReference.cache
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector_de_notas.Properties.Resources.resources
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector de notas.csproj.GenerateResource.cache
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector de notas.csproj.CoreCompileInputs.cache
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector de notas.exe
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector de notas.pdb
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector de notas.exe.config
+C:\Users\FDB\source\repos\Trabajos Practicos\Lector de notas\Lector de notas\obj\Debug\Lector_de_notas.Form1.resources
